@@ -160,7 +160,7 @@ LEXOPT		[aceknopr]
 M4QSTART    "[""["
 M4QEND      "]""]"
 
-FUNARGS     [^)]*
+FUNARGS     ([^()]|\([^()]*\))*
 
 %{
 void context_call(char *);
