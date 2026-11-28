@@ -49,6 +49,8 @@ declared_yyinput_r
 declared_yyinput_r.c
 declared_yyunput
 declared_yyunput.c
+twoarg_yyunput
+twoarg_yyunput.c
 cxx_yyunput_member
 cxx_yyunput_member.cc
 cxx_nodefault

@@ -91,6 +91,7 @@ SPORADIC_TESTS = \
 	declared_yyinput \
 	declared_yyinput_r \
 	declared_yyunput \
+	twoarg_yyunput \
 	cxx_yyunput_member \
 	cxx_nodefault \
 	buf_size_section1 \
@@ -194,6 +195,7 @@ at_bol_member_SOURCES = at_bol_member.l
 declared_yyinput_SOURCES = declared_yyinput.l
 declared_yyinput_r_SOURCES = declared_yyinput_r.l
 declared_yyunput_SOURCES = declared_yyunput.l
+twoarg_yyunput_SOURCES = twoarg_yyunput.l
 cxx_yyunput_member_SOURCES = cxx_yyunput_member.ll
 cxx_nodefault_SOURCES = cxx_nodefault.ll
 buf_size_section1_SOURCES = buf_size_section1.l
@@ -314,6 +316,7 @@ CLEANFILES = \
 	declared_yyinput.c \
 	declared_yyinput_r.c \
 	declared_yyunput.c \
+	twoarg_yyunput.c \
 	cxx_yyunput_member.cc \
 	cxx_nodefault.cc \
 	buf_size_section1.c \
